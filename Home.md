@@ -17,7 +17,6 @@ Welcome to the Python_manager_class wiki!
 >ssh-keygen -t rsa
 
 2. Копируем этот ключ на каждый компьютер ученика
-
 >ssh-copy-id istorik@192.168.10.51
 
 >ssh-copy-id istorik@192.168.10.52
